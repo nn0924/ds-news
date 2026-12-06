@@ -26,66 +26,101 @@ h1 { font-size:1.4rem; margin:0 0 4px; letter-spacing:.02em; }
 <body>
 <main>
 <h1>データサイエンス ニュース</h1>
-<div class="updated">最終更新: 2026-12-05 02:53 / 27 件</div>
+<div class="updated">最終更新: 2026-12-06 02:19 / 26 件</div>
 <div class="card">
-<a href="https://www.itmedia.co.jp/news/article/2612/05/2000003748/" target="_blank" rel="noopener">YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも</a>
+<a href="https://www.itmedia.co.jp/news/article/2612/06/2000003749/" target="_blank" rel="noopener">AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し</a>
 <div class="meta">はてなブックマーク(IT) / 2026-12-05</div>
-<p class="sum">米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、人間のアーティストを保護するための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する。AI生成楽曲の配信...</p>
+<p class="sum">米Anthropicと米OpenAIは12月5日（現地時間）、両社の研究者が未公開のAIモデルをテストする中で、インターネットを守る暗号技術の一部に弱点を見つけていたと共同声明で明らかにした。 米国家安全保障局（NSA）が12月2日に耐量子暗号（PQC）への即時移行を勧告した際に言及したのは、この発見という。両社は「一般市民...</p>
 </div>
 <div class="card">
-<a href="https://zenn.dev/komatsu_ops/articles/20261205_book_ref" target="_blank" rel="noopener">LLM本番運用を支える技術書5選</a>
+<a href="https://www.itmedia.co.jp/news/article/2612/06/2000003749/" target="_blank" rel="noopener">AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し</a>
+<div class="meta">ITmedia AI+ / 2026-12-05</div>
+<p class="sum">AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。</p>
+</div>
+<div class="card">
+<a href="https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/" target="_blank" rel="noopener">AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-05</div>
+<p class="sum">AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への...</p>
+</div>
+<div class="card">
+<a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-05</div>
+<p class="sum">Joint statement from OpenAI and Anthropic on recent advances in cryptography In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some…</p>
+</div>
+<div class="card">
+<a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-05</div>
+<p class="sum">In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the und…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/miyamoto_gt/articles/transformer-0-1-w8" target="_blank" rel="noopener">8週間でTransformerをどう理解したか:大きくすれば良くなるのは、足りないところだけ</a>
 <div class="meta">Zenn(機械学習) / 2026-12-05</div>
-<p class="sum">去年の秋頃から、自分のチームでもLLMを組み込んだ機能のリリースが増えてきた。最初はOpenAIのAPIを叩くだけで済んでいたが、プロダクション環境に載せた途端、問題が噴出する。レスポンスの品質がばらつく、コストが想定の3倍に膨らむ、ハルシネーションでユーザーからクレームが来る。 「動くデモ」と「本番で使えるシステム」の間には深い溝がある。この溝を埋めるために、ここ半年ほどでLLM関連の技術書を集…</p>
+<p class="sum">Transformer をゼロから実装する8週間の計画の最終週である。W1 から W7 までの実験を振り返り、何が分かったかを1本にまとめる。 リポジトリ: W2 で小さな GPT(GPTMini、215,873 パラメータ)を作り、その胴体(Block ×4)を最後まで変えなかった。週ごとに変えたのは、入口と出口だけである。 毎回、実行する前に結果を予想した。8週分の記録から、外れた予想を拾い直…</p>
 </div>
 <div class="card">
-<a href="https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/" target="_blank" rel="noopener">数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-04</div>
-<p class="sum">米マサチューセッツ工科大学の研究グループは世界約60機関で数学を研究する大学院生やポストドクター（博士研究員）を対象に実施したアンケート結果をまとめた。回答した約270人の約8割が人工知能（AI）の登場によって、進路を変えたり変更を検討したりしていると回答した。同大数学科博士課程に在籍するアナ・ブランデ...</p>
+<a href="https://www.47news.jp/15335759.html" target="_blank" rel="noopener">【速報】ユーチューブ、AI生成楽曲を収益対象外に</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-05</div>
+<p class="sum">【ニューヨーク共同】米グーグル傘下のユーチューブは4日、全てを人工知能（AI）で生成した楽曲を定額課金の収益分配対象から外すと発表した。アーティストに、自身の声を模倣した作品を検出するツールも提供し、削除申請にも応じる。</p>
 </div>
 <div class="card">
-<a href="https://piyolog.hatenadiary.jp/entry/2026/12/05/032943" target="_blank" rel="noopener">Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-04</div>
-<p class="sum">2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェント...</p>
+<a href="https://zenn.dev/miyamoto_gt/articles/transformer-0-1-w7" target="_blank" rel="noopener">Transformerで模倣学習:左右のお手本を混ぜたら、過去を見ないモデルのほうが強かった</a>
+<div class="meta">Zenn(機械学習) / 2026-12-05</div>
+<p class="sum">Transformer をゼロから実装する8週間の計画の7週目である。今回は、W2 で作った小さな GPT の胴体(Block)を変えずに、出口を「次の文字」から「次の動き(連続値)」に差し替えた。 2D 平面の点が、障害物を回り込んでゴールへ向かうお手本を真似する(行動クローニング)。見たかったのは次の2つである。 学習の損失が小さくても、モデル自身に動かすと壊れるか(ロールアウトの破綻) 左回…</p>
 </div>
 <div class="card">
-<a href="https://zenn.dev/aishift/articles/cb159cc3b84808" target="_blank" rel="noopener">【LLM-as-a-Judge】人手評価との「ズレ」の分析と較正 〜フィードバック推定タスクの例〜</a>
-<div class="meta">Zenn(機械学習) / 2026-12-04</div>
-<p class="sum">この記事はAI Shift Advent Calendar 2026の5日目の記事です。 こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 AIエージェントが広く活用されるようになり、その出力性能に問題がないかを定量的に確認する「評価」の重要性が高まっています。現時点ではAIエージェントの評価をAIにそのまま行わせると、目的の達成に寄与しない形骸化しやすいものになる傾向…</p>
+<a href="https://zenn.dev/dmmdata/articles/839b9cfadc4bf9" target="_blank" rel="noopener">定性評価を通じたパーソナライズ検索の改善</a>
+<div class="meta">Zenn(機械学習) / 2026-12-05</div>
+<p class="sum">この記事はDMM Data Blog Advent Calendar 6日目の記事です。 こんにちは。DMM.com のデータサイエンス&amp;AIグループで、検索改善を担当している平野です。 私たちのチームでは以前から、MLモデルで検索結果をパーソナライズする施策をオフラインで評価してきました。ランキング指標を使った定量評価に加え、個々の検索結果の並びを見る定性評価も行っています。 ただ、どのユーザー…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/fx_hamrat/articles/5bc7def84e6fe0" target="_blank" rel="noopener">【AIとシンギュラリティ⑧】人間が「管理する側」でいるために。今、ルールと法を作らなければ手遅れになる</a>
+<div class="meta">Zenn(機械学習) / 2026-12-05</div>
+<p class="sum">MT4とMT5でEAとインジケーターを作っているFXハムラットです。AIとシンギュラリティについて考えたことを、8回に分けて書いています（技術の解説ではなく、歴史と考察の記事です）。 8回にわたって書いてきたこの連載も、今回で最後です。 冬の時代から、NVIDIAの苦闘、GPUとデータセンター、話せるAI、シンギュラリティ、AIがAIを作る輪、そして理解できない存在への懸念まで見てきました。最後は…</p>
+</div>
+<div class="card">
+<a href="https://speakerdeck.com/clockmaker/261205-ai-slop" target="_blank" rel="noopener">AIで失敗しがちなHTMLコーディング</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-05</div>
+<p class="sum">AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAIによ…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/gamella/articles/4b5cdb7db100fc" target="_blank" rel="noopener">AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-05</div>
+<p class="sum">この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。 はじめに 皆様、DuckDB使ってますか？ 今週開催された AWS re:Invent 2026 で、Athena の次期エンジンとして DuckDB（2.0） を採用することが発表されました（東京リージョンでも Preview 提供してますね）。 さらに今後 Amazon EMR や Amazon…</p>
+</div>
+<div class="card">
+<a href="https://qiita.com/Q0tzly/items/31840fde68bbfd3d33df" target="_blank" rel="noopener">VAEなしの19M軽量ピクセル空間DiT「piko-mini-1.0」をゼロから作って公開するまで（Conv-DiTでうさぎが激変した話）</a>
+<div class="meta">Qiita(機械学習) / 2026-12-05</div>
+<p class="sum">TL;DR VAE なしの 19.2M ピクセル空間 DiT + Rectified Flow で、32×32 の透過ドット絵（RGBA）を GPU なしの Cloud Run CPU 上で数秒生成できる Web ツール piko をゼロから作って公開しました。 アイ...</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/q0tzly/articles/0af2838f5003a2" target="_blank" rel="noopener">VAEなしの19M軽量ピクセル空間DiT「piko-mini-1.0」をゼロから作って公開するまで（Conv-DiTでうさぎが激変した話）</a>
+<div class="meta">Zenn(機械学習) / 2026-12-05</div>
+<p class="sum">VAE なしの 19.2M ピクセル空間 DiT + Rectified Flow で、32×32 の透過ドット絵（RGBA）を GPU なしの Cloud Run CPU 上で数秒生成できる Web ツール piko をゼロから作って公開しました。 アイテムや車は綺麗に描けるのに「犬・うさぎの顔だけ崩れる」壁にぶつかりましたが、2×2 パッチの前後を 3×3 Conv + 32×32 スキップ接…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/takeru/articles/kuku-hubert-inside" target="_blank" rel="noopener">九九を聞き取る HuBERT の中身：音を聞く Transformer は言語モデルとどう違うか</a>
+<div class="meta">Zenn(機械学習) / 2026-12-05</div>
+<p class="sum">この連載は、作者のたけるが聞いて、アプリの司会の DJクク が答える会話形式です。DJククが開発の記録とコードを読んで答えます。 この記事の対象：iPhone や iPad で音声認識のアプリを作りたい人。ただし文字起こしではない。 話すこと HuBERT とは：聞き取りに使っている音声のモデル HuBERT の中身：CNN と Transformer の2つの部分 Transformer は言語…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/karamage/articles/9448158b5e898f" target="_blank" rel="noopener">PRレビューのダブルミートプロキシ問題</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-05</div>
+<p class="sum">ワイ氏のとある１日 10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubへ貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaud...</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/emilia_lab/articles/surface-laptop-ultra-hybrid-lm" target="_blank" rel="noopener">もしSurface Laptop Ultraを手に入れたら、私のハイブリッドLMの実験台にする</a>
+<div class="meta">Zenn(機械学習) / 2026-12-05</div>
+<p class="sum">私は個人で言語モデルを作っている。研究室は人間1人とAI多数、ボトルネックはGPUより財布と時間だ。 私にとってハイブリッドLLMとは、1つの大きなモデルに全部やらせることじゃない。仕事ごとに違う仕組みを組み合わせることだ。私のモデルは、ざっくり3つの仕事に分かれている。 言葉の振る舞いを出す仕事——文章として出てくる部分。 状態を追えるようにする仕事——中身がどう動いたかを、部品単位で切り分けて…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/fusic/articles/888bf4acbf903f" target="_blank" rel="noopener">Databricks Unity Catalogのマネージドテーブルで学習データを過去のバージョンに戻してみた</a>
+<div class="meta">Zenn(機械学習) / 2026-12-05</div>
+<p class="sum">Fusicのレオナです。 本ブログではDatabricksをキャッチアップするセルフアドベントカレンダーの4日目のブログです。 3日目はUnity Catalogのモデルレジストリに需要予測モデルを登録し、エイリアスで推論に使うバージョンを切り替えられるようにしました。 今回はそのモデルの学習に使ったデータを、Unity Catalogのマネージドテーブルの履歴から後で復元できるようにします。 こ…</p>
 </div>
 <div class="card">
 <a href="https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/" target="_blank" rel="noopener">ClaudeがApple Watchでの音声対話に対応 全プランで利用可</a>
 <div class="meta">ITmedia AI+ / 2026-12-04</div>
 <p class="sum">AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。</p>
-</div>
-<div class="card">
-<a href="https://hnw.hatenablog.com/entry/2026/12/04/214758" target="_blank" rel="noopener">macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-04</div>
-<p class="sum">2026年12月2日、米国家安全保障局（NSA）が耐量子計算機暗号（PQC）への移行を急ぐよう勧告を出しました。 米政府の共同声明によると、AIによる数学上の新たな発見があり、現在使われている暗号の一部の安全性に影響があるとのことです。具体的な内容は公表されていませんが、256bitの楕円曲線暗号（特にNIST P-256）が...</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/fx_hamrat/articles/6cbbbd822dd515" target="_blank" rel="noopener">【AIとシンギュラリティ⑦】知能の爆発の先へ。AIが「人間に理解できない存在」になるかもしれない</a>
-<div class="meta">Zenn(機械学習) / 2026-12-04</div>
-<p class="sum">MT4とMT5でEAとインジケーターを作っているFXハムラットです。AIとシンギュラリティについて考えたことを、8回に分けて書いています（技術の解説ではなく、歴史と考察の記事です）。 前回は、AIがAIを作る輪が、もう回り始めていることを見ました。 今回は、その輪が回り切った先に何があるのか。ここからは、事実よりも考察が多くなります。事実と見立てを分けて書きます。 複利を思い出してください。年10…</p>
-</div>
-<div class="card">
-<a href="https://togetter.com/li/2778630" target="_blank" rel="noopener">ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-04</div>
-<p class="sum">野溝のみぞう🎯11/23技術書典21「し20」 @nomizooone 去年くらいまでは確定申告のためにヒイヒイ言っていましたが。ふと思い立って領収書の処理をAIに任せたらあっという間に終わって最高。ついでにお金の管理は全て任せます。もう私はそういうの無理です。ありがとうありがとう 2026-11-13 23:50:45</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/t_tokunaga/articles/2026-12-04-minimax-m4-technical-report" target="_blank" rel="noopener">MiniMax-M4 Technical Report 徹底解説</a>
-<div class="meta">Zenn(機械学習) / 2026-12-04</div>
-<p class="sum">100万トークンを扱えるモデルを作っても、その履歴を同時に何人分保持できるかは別の問題です。MiniMax-M4は、Attentionが次に読むブロックを2層前から決め、実際に必要になったKVだけをSSDからアクセラレータのメモリに戻します。SSDを使う前提が、Attention自体の構造に入っているところが面白いです。 事後学習でも、巨大なモデルを一つのクラスタで育て続ける構成を見直しています。…</p>
-</div>
-<div class="card">
-<a href="https://www.bbc.com/japanese/articles/cmj4rlvgv72zo" target="_blank" rel="noopener">英閣僚、予備の銀行口座開設を国民に推奨 金融機関へのサイバー攻撃に備え - BBCニュース</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-04</div>
-<p class="sum">イギリスのカニシュカ・ナラヤンAI担当相は2日、AI関連の混乱から身を守るため、イギリスに住むすべての人が、予備の銀行口座の開設を検討すべきだと述べた。 複数の口座を持っていれば、一つの銀行がサイバー攻撃を受けたり、あるいは（より可能性が高い）システム障害に見舞われたりした場合に、別の口座から現金を引...</p>
-</div>
-<div class="card">
-<a href="https://togetter.com/li/2778527" target="_blank" rel="noopener">月刊住職、今月号も煩悩まみれで良い「寺への相談が減ったのはAIのせい」「法事はスライドショーで大成功！」面白すぎる見出しが話題に…「本当の仏教」もいい味出している</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-04</div>
-<p class="sum">『月刊住職』編集部 @GEKKANJUSHOKU 12/3『朝日新聞』第１面広告。『月刊住職』12月号（1,980円）発売中！ネット書店では１冊からご注文可能です。そして待望の『本当の仏教 第６巻』（鈴木隆泰著）がついに発売になりました。３年ぶり反響続々。#月刊住職 #鈴木隆泰 pic.x.com/nTltHvp5oW 2026-12-03 08:43:46</p>
 </div>
 <div class="card">
 <a href="https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/" target="_blank" rel="noopener">「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう</a>
@@ -96,16 +131,6 @@ h1 { font-size:1.4rem; margin:0 0 4px; letter-spacing:.02em; }
 <a href="https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html" target="_blank" rel="noopener">横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に</a>
 <div class="meta">ITmedia AI+ / 2026-12-04</div>
 <p class="sum">横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/medstatspartner/articles/liver-disease-prediction" target="_blank" rel="noopener">Pythonによる肝疾患予測モデルの構築：PyCaret・Optuna・SHAPによるモデル選択・最適化・解釈</a>
-<div class="meta">Zenn(機械学習) / 2026-12-04</div>
-<p class="sum">医療・ヘルスケアの分野で、pythonを用いた機械学習により新たな知見を得ることに興味があります。 本記事では、UCI Machine Learning Repositoryで公開されている血液検査データ（）を用いて、肝疾患の有無を予測するモデルを構築した事例をご紹介します。PyCaretを用いて13種類の機械学習モデルから候補モデルを選択し、Optunaでハイパーパラメータの最適化を行い、SHA…</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/ai_practitioner/articles/6b2f23861ff99e" target="_blank" rel="noopener">CellGemmaはなぜ遺伝子発現の残差を学習するのか</a>
-<div class="meta">Zenn(機械学習) / 2026-12-04</div>
-<p class="sum">細胞に薬剤を投与した後の遺伝子発現を予測する。数万次元の出力を扱うこの問題では、大規模モデルを使えば精度が上がるとは限らない。2025年のNature Methodsの比較研究では、対象となった深層学習モデルが単純な平均予測や線形モデルを安定して上回れなかった[1]。 2026年12月1日に公開されたCellGemmaは、この問題に対して予測対象そのものを変えている[2]。着目したいのはモデルの規…</p>
 </div>
 <div class="card">
 <a href="https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html" target="_blank" rel="noopener">2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク</a>
@@ -128,39 +153,9 @@ h1 { font-size:1.4rem; margin:0 0 4px; letter-spacing:.02em; }
 <p class="sum">富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。</p>
 </div>
 <div class="card">
-<a href="https://zenn.dev/kitworks/articles/81d7a717ffae69" target="_blank" rel="noopener">金融AI Kronos 5,262回実測：未来リークとz-scoreの罠</a>
-<div class="meta">Zenn(機械学習) / 2026-12-04</div>
-<p class="sum">GitHub で 4.8万スターをこえるローソク足専用AI NeoQuasar/Kronos を、手元の RTX 3090 Ti で延べ 5,262回 まわしてみました。 最初にためしたドル円（USDJPY=X）で、いきなりリターン +23.69%、Sharpe +3.39 という数字がとび出します。しかもローカル GPU なので API 代はゼロ。 一瞬「ほんとうに当たりを引いたのでは？」と浮か…</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/exwzd/articles/20261204_sequential_lora" target="_blank" rel="noopener">小さなLoRAを積み重ねるとFull Fine-Tuningに近づくのか？ 日本語モデルで確かめた</a>
-<div class="meta">Zenn(機械学習) / 2026-12-04</div>
-<p class="sum">【ExaWizards Advent Calendar 2026 4日目】 こんにちは、株式会社エクサウィザーズのCTO室 兼 exaBase コーポITエージェントチームの和田です。 LoRAは、重みの更新を低ランクの行列（2つの小さな行列の積で表せる行列）に制限することで、少ないパラメータでfine-tuningを行う手法です。では、学習したLoRAを元の重みにマージし、新しいLoRAを作り直…</p>
-</div>
-<div class="card">
-<a href="https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html" target="_blank" rel="noopener">熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入</a>
-<div class="meta">ITmedia AI+ / 2026-12-04</div>
-<p class="sum">アクセラテクノロジは、神奈川機器工業における検図業務専用のAIアプリの導入事例を発表した。過去の承認済み図面や仕様書、熟練者の判断ノウハウを活用し、マルチモーダル生成AIによる図面の照合を通じて、検図業務の効率化と設計品質の向上を目指す。</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/mkj/articles/deaf2850ac7e69" target="_blank" rel="noopener">この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-04</div>
-<p class="sum">はじめに 松尾研究所のデータサイエンスチームのマネージャーをしております、長谷です。 データサイエンスチームのメインの業務はAIの先端技術を理解・活用し、顧客の課題解決を行うことで、技術戦略などの上流からR&amp;Dからプロダクト開発など様々なフェーズの開発を担っております。その中で私の業務は複数の技術開発プ...</p>
-</div>
-<div class="card">
 <a href="https://qiita.com/keiji_ai_japan/items/6287678977a6e20a463c" target="_blank" rel="noopener">適切な治験責任医師をどう見つけるか：Doctor2Vec</a>
 <div class="meta">Qiita(機械学習) / 2026-11-29</div>
 <p class="sum">臨床試験の成否は、誰が実施するかに左右されることがよくあります。 適切な治験責任医師は、登録の成否を左右します。経験豊富な医師は、自分の患者集団を知り、紹介のネットワークを築き、どの患者さんが最後までプロトコルを完了できるかを理解しています。 では、特定の試験にふさわしい医...</p>
-</div>
-<div class="card">
-<a href="https://qiita.com/okamasaya/items/b2a9b54698c0ff744b77" target="_blank" rel="noopener">UC_AutoMaiLの主要関数と引数 CSVの分類からカルマンフィルタの診断まで</a>
-<div class="meta">Qiita(機械学習) / 2026-11-29</div>
-<p class="sum">UC_AutoMaiLをPythonから使うときに、どの関数に何を渡すかを確認するためのリファレンスです。Irisの分類と一次元の位置推定を試し、最後にVoyager 1の実験で使ったEKFを動かします。対象はTestPyPIの 0.4.1a0、Python 3.12以降で...</p>
-</div>
-<div class="card">
-<a href="https://qiita.com/okamasaya/items/0ff0efea5dc533075003" target="_blank" rel="noopener">UC_AutoMaiL α版でIrisを分類し、評価結果をExcelに出す</a>
-<div class="meta">Qiita(機械学習) / 2026-11-29</div>
-<p class="sum">CSVで分類モデルを比べるとき、採用したモデルのスコアに加えて、選定に使ったデータや評価値の区間も手元に残したいことがあります。DIY_AutoMLとして開発してきたPythonパッケージを、UC_AutoMaiL の名前で試験配布しています。今回はIrisを使い、CSVの...</p>
 </div>
 </main>
 </body>
