@@ -1,54 +1,52 @@
-# データサイエンス ニュースダイジェスト (2026-12-06)
+# データサイエンス ニュースダイジェスト (2026-12-07)
 
-- [AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し](https://www.itmedia.co.jp/news/article/2612/06/2000003749/) — はてなブックマーク(IT) / 2026-12-05
-  - 米Anthropicと米OpenAIは12月5日（現地時間）、両社の研究者が未公開のAIモデルをテストする中で、インターネットを守る暗号技術の一部に弱点を見つけていたと共同声明で明らかにした。 米国家安全保障局（NSA）が12月2日に耐量子暗号（PQC）への即時移行を勧告した際に言及したのは、この発見という。両社は「一般市民...
-- [AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し](https://www.itmedia.co.jp/news/article/2612/06/2000003749/) — ITmedia AI+ / 2026-12-05
-  - AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。
-- [AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し](https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/) — はてなブックマーク(IT) / 2026-12-05
-  - AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への...
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/) — はてなブックマーク(IT) / 2026-12-05
-  - Joint statement from OpenAI and Anthropic on recent advances in cryptography In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some…
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — はてなブックマーク(IT) / 2026-12-05
-  - In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the und…
-- [8週間でTransformerをどう理解したか:大きくすれば良くなるのは、足りないところだけ](https://zenn.dev/miyamoto_gt/articles/transformer-0-1-w8) — Zenn(機械学習) / 2026-12-05
-  - Transformer をゼロから実装する8週間の計画の最終週である。W1 から W7 までの実験を振り返り、何が分かったかを1本にまとめる。 リポジトリ: W2 で小さな GPT(GPTMini、215,873 パラメータ)を作り、その胴体(Block ×4)を最後まで変えなかった。週ごとに変えたのは、入口と出口だけである。 毎回、実行する前に結果を予想した。8週分の記録から、外れた予想を拾い直…
-- [【速報】ユーチューブ、AI生成楽曲を収益対象外に](https://www.47news.jp/15335759.html) — はてなブックマーク(IT) / 2026-12-05
-  - 【ニューヨーク共同】米グーグル傘下のユーチューブは4日、全てを人工知能（AI）で生成した楽曲を定額課金の収益分配対象から外すと発表した。アーティストに、自身の声を模倣した作品を検出するツールも提供し、削除申請にも応じる。
-- [Transformerで模倣学習:左右のお手本を混ぜたら、過去を見ないモデルのほうが強かった](https://zenn.dev/miyamoto_gt/articles/transformer-0-1-w7) — Zenn(機械学習) / 2026-12-05
-  - Transformer をゼロから実装する8週間の計画の7週目である。今回は、W2 で作った小さな GPT の胴体(Block)を変えずに、出口を「次の文字」から「次の動き(連続値)」に差し替えた。 2D 平面の点が、障害物を回り込んでゴールへ向かうお手本を真似する(行動クローニング)。見たかったのは次の2つである。 学習の損失が小さくても、モデル自身に動かすと壊れるか(ロールアウトの破綻) 左回…
-- [定性評価を通じたパーソナライズ検索の改善](https://zenn.dev/dmmdata/articles/839b9cfadc4bf9) — Zenn(機械学習) / 2026-12-05
-  - この記事はDMM Data Blog Advent Calendar 6日目の記事です。 こんにちは。DMM.com のデータサイエンス&AIグループで、検索改善を担当している平野です。 私たちのチームでは以前から、MLモデルで検索結果をパーソナライズする施策をオフラインで評価してきました。ランキング指標を使った定量評価に加え、個々の検索結果の並びを見る定性評価も行っています。 ただ、どのユーザー…
-- [【AIとシンギュラリティ⑧】人間が「管理する側」でいるために。今、ルールと法を作らなければ手遅れになる](https://zenn.dev/fx_hamrat/articles/5bc7def84e6fe0) — Zenn(機械学習) / 2026-12-05
-  - MT4とMT5でEAとインジケーターを作っているFXハムラットです。AIとシンギュラリティについて考えたことを、8回に分けて書いています（技術の解説ではなく、歴史と考察の記事です）。 8回にわたって書いてきたこの連載も、今回で最後です。 冬の時代から、NVIDIAの苦闘、GPUとデータセンター、話せるAI、シンギュラリティ、AIがAIを作る輪、そして理解できない存在への懸念まで見てきました。最後は…
-- [AIで失敗しがちなHTMLコーディング](https://speakerdeck.com/clockmaker/261205-ai-slop) — はてなブックマーク(IT) / 2026-12-05
-  - AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAIによ…
-- [AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法](https://zenn.dev/gamella/articles/4b5cdb7db100fc) — はてなブックマーク(IT) / 2026-12-05
-  - この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。 はじめに 皆様、DuckDB使ってますか？ 今週開催された AWS re:Invent 2026 で、Athena の次期エンジンとして DuckDB（2.0） を採用することが発表されました（東京リージョンでも Preview 提供してますね）。 さらに今後 Amazon EMR や Amazon…
+- [GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB](https://levtech.jp/media/detail_976/) — はてなブックマーク(IT) / 2026-12-07
+  - 西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプリケーション開発ユニット 上級研究員。京都大学大学院理学研究科博士課程修了。大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やGPU対応に携わる。生成AIを活用した科学技術計算ソフト...
+- [歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/) — ITmedia AI+ / 2026-12-07
+  - 「生成AIを使って制作したファンアートの投稿はご遠慮ください。クリエイターの方々を傷つけることになります」
+- [“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html) — ITmedia AI+ / 2026-12-07
+  - ソブリンAIを選ぶ際、ベンダーがうたうソブリン性をどこまで信頼できるのか。データの保管場所だけではなく、契約やネットワークにも目を向ける必要があるのはなぜか。Omdiaの調査から探る。
+- [「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える](https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64) — はてなブックマーク(IT) / 2026-12-07
+  - はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこでは...
+- [AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html) — ITmedia AI+ / 2026-12-06
+  - みんなの銀行と、同行のシステム開発・運営を担うゼロバンク・デザインファクトリーは、AI駆動開発の拡大に伴うLLMの利用コストの増加や、監査への対応といった課題を解決するために、LLMへのアクセスを一元管理する基盤を整備している。どのような仕組みなのか。
+- [【Hothotレビュー】 約95万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) — はてなブックマーク(IT) / 2026-12-06
+  - 【Hothotレビュー】 約95万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測
+- [戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？](https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/) — はてなブックマーク(IT) / 2026-12-06
+  - AIを軍事兵器や戦争の作戦立案に統合する動きが進められており、すでにウクライナ・パレスチナ・イランなどへの軍事攻撃にAIが利用されています。AIや安全保障の研究者、ジャーナリストらが、戦争や軍事侵攻の際にAIを用いて人々を殺害する「AIキルチェーン」がどうなっているのかを示したウェブサイト「Anatomy Of An A...
+- [「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略](https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/) — ITmedia AI+ / 2026-12-06
+  - 生成AIがコーディングを担うようになり、使える言語やツールだけではエンジニアの強みを語りにくくなった。研究開発から事業づくりまで経験してきた元ニコニコ動画のエンジニアが、AI時代にこそ価値が上がるスキルの正体を語る。
+- [関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？](https://www.itmedia.co.jp/business/articles/2612/07/news012.html) — ITmedia AI+ / 2026-12-06
+  - 関西電力が“脱JTC”を目指している。AIファーストを掲げ、会議に「AI悪魔」を召喚するなどユニークな取り組みを実行する同社。変革の道筋を、IT戦略室長が語る。
+- [銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略](https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/) — ITmedia AI+ / 2026-12-06
+  - 中国銀行が金融機関の厳格な統制を維持しながら、ローコード基盤を用いた内製開発を本格化できた理由とは。
+- [AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析](https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html) — ITmedia AI+ / 2026-12-06
+  - AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。
+- [ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される](https://www.itmedia.co.jp/news/article/2612/07/2000003752/) — はてなブックマーク(IT) / 2026-12-06
+  - 「DAISO」を運営する大創産業（東広島市）は12月4日、店舗で商品の取り寄せ（別注）を受け付ける「店舗別注システム」が不正アクセスを受け、顧客の個人情報約26万6000件が外部に漏えいしたと発表した。現在、すべての店舗で別注の受付を停止している。 漏えいしたのは、2021年2月18日～26年11月30日にDAISO店舗で商品の...
+- [Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html) — ITmedia AI+ / 2026-12-06
+  - AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残っていた認証情報が、この1カ月で相次いで漏えいした。エージェントに渡した認証情報はどこに保存されるのか、なぜ外部から見つかるのか、そして今できる対策を整理する。
+- [Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に](https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html) — はてなブックマーク(IT) / 2026-12-06
+  - Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーシ...
+- [ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始](https://www.publickey1.jp/blog/26/rexmacwindows.html) — はてなブックマーク(IT) / 2026-12-06
+  - HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windows版とLinux版はアーリーアクセス版として提供が開始されました。 Meet Rex, now publicly available. ...
+- [JODD を現実シーンマルチエージェント軌道予測データセットへ変換する](https://zenn.dev/haradatm/articles/c431299a507477) — Zenn(機械学習) / 2026-12-06
+  - 本記事は、Turingが公開しているJapan Open Driving Dataset(JODD)のサンプルをArgoverse 2 Motion Forecasting形式へ変換して軌道予測モデルを試すシリーズの第3弾です。 第1弾: QCNetをJODDサンプルで試す: AIによるデータ変換から推論・FT前後の比較まで 第2弾: SHARPをJODDサンプルで試す: 同一変換データでの推論・…
+- [Style-Bert-VITS2 で自分の声を学習したら棒読みになった ― 原因を数字で切り分けて直した記録](https://zenn.dev/handesen/articles/myvoice-sbv2-bomisou-fix) — Zenn(機械学習) / 2026-12-06
+  - 読み上げソフトはもう十分ある。でも、どれも誰かの声です。欲しかったのはテキストを投げると自分の声の wav が返るサーバでした。Style-Bert-VITS2 に自分の録音を学習させたところ、出来上がった声は棒読みでした。その原因を数字で切り分けて直し、「直った」を生の録音との距離で確かめるまでの記録です。学習データは全部私自身の録音で、他人の声やモデルは使っていません。 <!-- 題の案（本人…
+- [サッカーでわかるRoboCup 3D（RCSS3D）と機械学習入門：ゼロからロボットチームを作って育てた記録](https://zenn.dev/neko3cs/articles/rcss3d-ml-introduction-for-beginners) — Zenn(機械学習) / 2026-12-06
+  - 学生時代の卒業研究で触っていた「RoboCup Soccer Simulation 3D（RCSS3D）」を懐かしみながら、実験用のリポジトリを作りました。 最初はちょっと動かして遊んでみようくらいの気持ちでした。ところが、C#（.NET 11）で11対11のサッカーロボットチームをゼロから実装し、さらにPythonで3種類の機械学習・最適化を試すところまで進みました。 この記事では、RCSS3D…
+- [Transformer0-1:8週間でTransformerを0から組み立てた記録](https://zenn.dev/miyamoto_gt/books/transformer-0-1) — Zenn(機械学習) / 2026-12-06
+  - 小さなGPTを0から実装し、胴体を変えずに入口と出口を付け替えながら、8週間で何が効いて何が効かなかったかを数字で確かめた記録の目次。各チャプターは要約と、本編の記事へのリンクからなる。
+- [テニスラケット画像からラケット名を判定するアプリをつくった](https://zenn.dev/koji520/articles/tennis-racket-image-classification-ai-app) — Zenn(機械学習) / 2026-12-06
+  - とあるカリキュラムでAIアプリ開発を学んだので、画像認識AIをつかったWebアプリをつくってみた記録の記事です。 私は普段Webアプリケーションの開発を仕事としており、AI開発ははじめてです。 私は学生時代からテニスをはじめて、社会人となった現在もゆるく続けています。 テニスラケットでは、同じメーカーの同じラケットのシリーズであっても、2〜3年おきに新しいバージョンが発売されます。 例えば、Aメー…
+- [AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/06/182337) — はてなブックマーク(IT) / 2026-12-06
+  - 2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAI...
+- [Databricksで気温と降水量の観測データをUnity Catalogのテーブルに取り込み、特徴量にしてみた](https://zenn.dev/fusic/articles/2b542cd6fd09a8) — Zenn(機械学習) / 2026-12-06
+  - Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの6日目です。 5日目は、Serverless SQL Warehouseで特徴量とラベルを集計し、データリークされていないかをSQLで検証しました。 今回は、アメリカ海洋大気庁(NOAA)が公開している気象データを、既存のテーブルと時刻と単位をそろえてUnity Catalogのマネージドテー…
+- [テストは全部通るのに、お手本の答えが 0 点だった ── 強化学習をエージェントに任せるための点検スキル](https://zenn.dev/atemoya/articles/3e89fc703d7530) — Zenn(機械学習) / 2026-12-06
+  - 35B のモデルに、コードのバグの直し方を学ばせようとしていました。 やり方はこうです。モデルに修正を何通りも書かせて、採点する。点の高い修正と低い修正を組にして、「こっちのほうが良い」と教える（SimPO という、組で好みを教える学習法です。そのあとに強化学習の GRPO を続ける計画でした）。採点の仕組みも学習のスクリプトも、コーディングエージェントと一緒に組みました。GPU は Colab…
+- [Databricks Serverless SQL Warehouseで特徴量とラベルをSQLで検証してみた](https://zenn.dev/fusic/articles/3e7e91f1debfa1) — Zenn(機械学習) / 2026-12-06
+  - Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの5日目です。 4日目は、Unity Catalogのマネージドテーブルの履歴を使い、モデルの学習に使ったデータを後から復元できるようにしました。 今回は、その学習データの特徴量とラベルに誤りがないかを、Serverless SQL WarehouseからSQLで確かめます。 この連載では、NY…
 - [VAEなしの19M軽量ピクセル空間DiT「piko-mini-1.0」をゼロから作って公開するまで（Conv-DiTでうさぎが激変した話）](https://qiita.com/Q0tzly/items/31840fde68bbfd3d33df) — Qiita(機械学習) / 2026-12-05
   - TL;DR VAE なしの 19.2M ピクセル空間 DiT + Rectified Flow で、32×32 の透過ドット絵（RGBA）を GPU なしの Cloud Run CPU 上で数秒生成できる Web ツール piko をゼロから作って公開しました。 アイ...
-- [VAEなしの19M軽量ピクセル空間DiT「piko-mini-1.0」をゼロから作って公開するまで（Conv-DiTでうさぎが激変した話）](https://zenn.dev/q0tzly/articles/0af2838f5003a2) — Zenn(機械学習) / 2026-12-05
-  - VAE なしの 19.2M ピクセル空間 DiT + Rectified Flow で、32×32 の透過ドット絵（RGBA）を GPU なしの Cloud Run CPU 上で数秒生成できる Web ツール piko をゼロから作って公開しました。 アイテムや車は綺麗に描けるのに「犬・うさぎの顔だけ崩れる」壁にぶつかりましたが、2×2 パッチの前後を 3×3 Conv + 32×32 スキップ接…
-- [九九を聞き取る HuBERT の中身：音を聞く Transformer は言語モデルとどう違うか](https://zenn.dev/takeru/articles/kuku-hubert-inside) — Zenn(機械学習) / 2026-12-05
-  - この連載は、作者のたけるが聞いて、アプリの司会の DJクク が答える会話形式です。DJククが開発の記録とコードを読んで答えます。 この記事の対象：iPhone や iPad で音声認識のアプリを作りたい人。ただし文字起こしではない。 話すこと HuBERT とは：聞き取りに使っている音声のモデル HuBERT の中身：CNN と Transformer の2つの部分 Transformer は言語…
-- [PRレビューのダブルミートプロキシ問題](https://zenn.dev/karamage/articles/9448158b5e898f) — はてなブックマーク(IT) / 2026-12-05
-  - ワイ氏のとある１日 10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubへ貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaud...
-- [もしSurface Laptop Ultraを手に入れたら、私のハイブリッドLMの実験台にする](https://zenn.dev/emilia_lab/articles/surface-laptop-ultra-hybrid-lm) — Zenn(機械学習) / 2026-12-05
-  - 私は個人で言語モデルを作っている。研究室は人間1人とAI多数、ボトルネックはGPUより財布と時間だ。 私にとってハイブリッドLLMとは、1つの大きなモデルに全部やらせることじゃない。仕事ごとに違う仕組みを組み合わせることだ。私のモデルは、ざっくり3つの仕事に分かれている。 言葉の振る舞いを出す仕事——文章として出てくる部分。 状態を追えるようにする仕事——中身がどう動いたかを、部品単位で切り分けて…
-- [Databricks Unity Catalogのマネージドテーブルで学習データを過去のバージョンに戻してみた](https://zenn.dev/fusic/articles/888bf4acbf903f) — Zenn(機械学習) / 2026-12-05
-  - Fusicのレオナです。 本ブログではDatabricksをキャッチアップするセルフアドベントカレンダーの4日目のブログです。 3日目はUnity Catalogのモデルレジストリに需要予測モデルを登録し、エイリアスで推論に使うバージョンを切り替えられるようにしました。 今回はそのモデルの学習に使ったデータを、Unity Catalogのマネージドテーブルの履歴から後で復元できるようにします。 こ…
-- [ClaudeがApple Watchでの音声対話に対応 全プランで利用可](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/) — ITmedia AI+ / 2026-12-04
-  - AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。
-- [「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/) — ITmedia AI+ / 2026-12-04
-  - Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。
-- [横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に](https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html) — ITmedia AI+ / 2026-12-04
-  - 横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。
-- [2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク](https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html) — ITmedia AI+ / 2026-12-04
-  - 米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。
-- [AWSとOpenAIが協力してFDEを展開へ](https://www.itmedia.co.jp/news/article/2612/04/2000003712/) — ITmedia AI+ / 2026-12-04
-  - 米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。
-- [始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？](https://www.itmedia.co.jp/business/articles/2612/04/news074.html) — ITmedia AI+ / 2026-12-04
-  - データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に基づき、複数エリアに建設する。
-- [富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/) — ITmedia AI+ / 2026-12-04
-  - 富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。
-- [適切な治験責任医師をどう見つけるか：Doctor2Vec](https://qiita.com/keiji_ai_japan/items/6287678977a6e20a463c) — Qiita(機械学習) / 2026-11-29
-  - 臨床試験の成否は、誰が実施するかに左右されることがよくあります。 適切な治験責任医師は、登録の成否を左右します。経験豊富な医師は、自分の患者集団を知り、紹介のネットワークを築き、どの患者さんが最後までプロトコルを完了できるかを理解しています。 では、特定の試験にふさわしい医...
