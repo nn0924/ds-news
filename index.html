@@ -26,11 +26,91 @@ h1 { font-size:1.4rem; margin:0 0 4px; letter-spacing:.02em; }
 <body>
 <main>
 <h1>データサイエンス ニュース</h1>
-<div class="updated">最終更新: 2026-12-11 10:54 / 28 件</div>
+<div class="updated">最終更新: 2026-12-12 11:01 / 28 件</div>
 <div class="card">
-<a href="https://zenn.dev/mst_design2020/articles/cc2069f279c167" target="_blank" rel="noopener">動きながら計画するp-bit型ネットワーク：途中で変わる迷路と、移動平均の「残りのずれ」で止める停止規則</a>
-<div class="meta">Zenn(機械学習) / 2026-12-11</div>
-<p class="sum">AKANEアーキテクチャという、p-bit（確率的ビット）で推論・計画を行うAIの構想を研究しています。この記事は前の記事「p-bit型ネットワークの停止規則を比べる」の続きです。コード・結果・記録はすべて GitHub の pbit-local-world-model（Follow-up 5 の節）にあります。p-bitの確率的な二値動作をCPU上のソフトウェアで模擬したネットワークを扱います。…</p>
+<a href="https://zenn.dev/airion_techblog/articles/polar_express_blog" target="_blank" rel="noopener">[論文紹介] The Polar Express: Muon optimizerのための最適な係数</a>
+<div class="meta">Zenn(機械学習) / 2026-12-12</div>
+<p class="sum">Airion株式会社でインターンをしている東京大学4年の吉平です。 AirionではAIに関する内容の勉強会を毎週開催しています。ラダー生成などを目的としてLLMの開発も行っており、LLMに関連する内容として、今回は近年のLLMの事前学習などで広く用いられているMuon optimizerでのNS iterationでの係数について、最近の研究でも用いられているPolar Expressについて紹…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/beyond_fuji/articles/56905c09e5aa1a" target="_blank" rel="noopener">Transformerを理解するためのEmbedding入門</a>
+<div class="meta">Zenn(機械学習) / 2026-12-12</div>
+<p class="sum">Embedding（埋め込み）は、単語やトークンのような「記号」を、意味を反映した数値ベクトルに変換する仕組みです。Transformerを含むほぼすべての言語モデルは、入力の最初の処理としてEmbeddingを通ります。 対象読者 機械学習の基礎（ベクトル、行列、勾配降下法）は知っている人 Transformerの図は見たことがあるが、入力部分の「Input Embedding」が何をしているの…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/mediiiiium/articles/theta-lineage-public-embeddings" target="_blank" rel="noopener">Thetaの公開埋め込み5万件で、モデルの親の候補は絞れた</a>
+<div class="meta">Zenn(機械学習) / 2026-12-12</div>
+<p class="sum">2026年12月8日に発表された Theta は、文章や画像ではなく、AIモデルの重みそのものを学んだモデルです。モデル1個を128次元の点に埋め込み（embedding）、5万モデル分の点を Model Atlas として公開しています。 この点の集まりから、モデルの家系（どの親から微調整されたか）が読めるかを試しました。公開されているのは埋め込みだけで、どの点がどのモデルかは書かれていません。…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/taikatayose/articles/0210bb9ee91d96" target="_blank" rel="noopener">同一原理で複数モダリティ（画像・音声・言語…）複数タスク（分類・生成・異常検知…）が動く「汎用脳型アーキテクチャ」を作った話</a>
+<div class="meta">Zenn(機械学習) / 2026-12-12</div>
+<p class="sum">「汎用脳型アーキテクチャを作った」と言うと大きく聞こえるかもしれませんが、ここで言う「汎用」とは AGI を作ったという意味ではありません。 画像・音声・言語・論理といった異なるモダリティだけでなく、分類・生成・欠損補完・異常検知といった異なるタスクまで、誤差逆伝播を使わない 1 つの局所学習アーキテクチャで統一的に動かせるようにした、という意味での汎用性です。 まずはブラウザ上でそのまま動くライ…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/lonebula/articles/guide-error-guided-masking-llm" target="_blank" rel="noopener">AIの計算ミスは「全部書き直す」より「間違えた行から直す」方が強い。GUIDEを読んで</a>
+<div class="meta">Zenn(機械学習) / 2026-12-12</div>
+<p class="sum">数学の問題を解くとき、途中の1行で計算を間違えると、そのあとの行は全部ずれてしまいますよね。私も手計算をしていて、最後の答えが合わないときに「どこから間違えたんだろう」と上からたどり直すことがよくあります。全部を消して書き直すよりも、間違えた場所を見つけて、そこから先だけ直す方が速くて確実だったりします。 今回読んだ論文は、まさにその感覚をLLMの推論に持ち込んだものです。「直す範囲をどう決めるか…</p>
+</div>
+<div class="card">
+<a href="https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868" target="_blank" rel="noopener">Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-12</div>
+<p class="sum">2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。 https://classmethod.connpass.com/event/411411/ 1. 動画で概要をざっくり理解する（explainer-video） 2. PRを関心ごとに小さく分け…</p>
+</div>
+<div class="card">
+<a href="https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/" target="_blank" rel="noopener">I turned old phones into a distributed NAS and gained 2TB of local storage</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-12</div>
+<p class="sum">Pankil is a Civil Engineer turned freelance writer from Ahmedabad, India. As a long-time Windows and Android user, he has extensive knowledge of both operating systems and specializes in creating how-…</p>
+</div>
+<div class="card">
+<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-12</div>
+<p class="sum">English · 简体中文 · 日本語 · 한국어 ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highes…</p>
+</div>
+<div class="card">
+<a href="https://www.gizmodo.jp/article/2612-muse-iphone-widget-creation/" target="_blank" rel="noopener">自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました | ギズモード・ジャパン</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-12</div>
+<p class="sum">画期的！ Museで作ったミニアプリやカスタマイズしたアバターを、iPhoneのホーム画面に置けるって知ってました？ Screenshot: ヤタガイ/via Muse私がやってみたのは、MetaのパーソナルAIエージェント「Muse」のスペース機能で作ったミニアプリのウィジェット化。なんだか難しそうに聞こえますが、やってみると、普段iPho...</p>
+</div>
+<div class="card">
+<a href="https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62" target="_blank" rel="noopener">今日から始める AI×bot - Qiita</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-12</div>
+<p class="sum">この記事は「botter／AI投資アドベントカレンダー」12日目の記事です。 「botを作ってみたいけど、最初に何を作ればいいか分からない……」 たぶん、これから始めようとする人の99%はここで止まると思います。自分もそうでした。 そこで今回は、いきなり取引botを作り始めるのではなく、**「まずは勝っている人を徹底的に...</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/4k_champion/articles/keiba-ai-half-year-lessons" target="_blank" rel="noopener">競馬AIを個人で半年作って分かったこと：全体像と「回収率100%の壁」</a>
+<div class="meta">Zenn(機械学習) / 2026-12-12</div>
+<p class="sum">2026年の1月から8月にかけて、競馬（JRA）のレースを予想するAIを個人で作りました。過去のレース結果から機械学習モデルを学習させ、レースの発走前に「この馬は3着以内に入りそうか」を予測します。条件を満たす馬がいれば、自作のiPhoneアプリに通知が届きます。 先に結論を書いておくと、このAIで競馬に勝ち越すことはできていません。ただ、作って、測って、直してをくり返すうちに、「機械学習のモデル…</p>
+</div>
+<div class="card">
+<a href="https://newsdig.tbs.co.jp/articles/-/3150776" target="_blank" rel="noopener">【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-12</div>
+<p class="sum">【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/oggata/articles/699c213460432f" target="_blank" rel="noopener">世界モデルの「夢」はなぜ崩れるのか — 文脈へのノイズ付加で400ステップ崩れない夢を作る</a>
+<div class="meta">Zenn(機械学習) / 2026-12-12</div>
+<p class="sum">この記事は、Zenn の本 「Hugging Face ZeroGPUで作る世界モデル入門」 の第 11 章を、単独で読めるように再構成したものです。 キーを押すと、AI が次の画面を「夢見て」描き出す——そんな小さな世界を、自分の手で作る本です。 左: 本物の世界（ゲームのプログラム） 右: 拡散モデルが夢見た世界。同じ行動を入力し、最初の 4 枚以外はすべてモデルが生成した画面 右側の画面を描…</p>
+</div>
+<div class="card">
+<a href="https://zenn.dev/tsuginoteworks/articles/65fdc7c9dc35ef" target="_blank" rel="noopener">G検定シラバス頻出用語を分野別に整理する｜機械学習・深層学習・法律・倫理</a>
+<div class="meta">Zenn(機械学習) / 2026-12-12</div>
+<p class="sum">G検定（ジェネラリスト検定）は、JDLA（日本ディープラーニング協会）が実施する、AI・ディープラーニングの基礎知識を問う試験です。現行シラバスはG2024#6で、人工知能の基礎から機械学習・深層学習の要素技術、応用例、社会実装、数理・統計、法律・契約、倫理・ガバナンスまで幅広く出題されます。試験時間はオンライン受験で100分、問題数は約145問とされています（合格基準は非公表）。 範囲が広いぶん…</p>
+</div>
+<div class="card">
+<a href="https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html" target="_blank" rel="noopener">ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-12</div>
+<p class="sum">ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始 「Xperia」などスマホへの搭載はどうなる？ SNSやニュースサイトで目にする写真や動画について、「これは本当に撮られたものなのか、それとも生成AIが作ったものなのか」と疑う場面が増えた。生成AIの進化によって、本物と見分けがつかないほど精巧な画像...</p>
+</div>
+<div class="card">
+<a href="https://www.itmedia.co.jp/news/article/2612/12/2000003979/" target="_blank" rel="noopener">OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える</a>
+<div class="meta">ITmedia AI+ / 2026-12-12</div>
+<p class="sum">OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。</p>
+</div>
+<div class="card">
+<a href="https://github.com/RitOnchain/awesome-free-ai-apis" target="_blank" rel="noopener">GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.</a>
+<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
+<p class="sum">The most complete, hand-verified list of AI APIs you can use for free, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for Claude Code, Cu…</p>
 </div>
 <div class="card">
 <a href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/" target="_blank" rel="noopener">FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能</a>
@@ -38,24 +118,9 @@ h1 { font-size:1.4rem; margin:0 0 4px; letter-spacing:.02em; }
 <p class="sum">成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。</p>
 </div>
 <div class="card">
-<a href="https://zenn.dev/robert_takigawa/books/us-etf-jp-sector-prediction" target="_blank" rel="noopener">当たるのに儲からない ― 米国ETFで日本株セクターを予測するAIを作り、半年本番運用した全記録</a>
-<div class="meta">Zenn(機械学習) / 2026-12-11</div>
-<p class="sum">前の晩の米国のセクターETFから、その日の日本のTOPIX-17セクターETFを予測するプログラムを作り、半年間、毎朝本番で動かしました。方向は75.5%当たったのに、朝9時に買って取れたのは平均0.12%。データ集め、モデル、リークとバグ、フィルター、自動化、実弾、半年分の答え合わせまで、数字を作り直しながら記録しました。時系列予測を自分で作る人のための検証チェックリスト付き。教育・技術解説の本…</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/oursship/articles/6dead33f2331a2" target="_blank" rel="noopener">4Bの小型モデルでClaudeに迫る。SESメール構造化AI「Oursship-4B」の開発と高速化の記録</a>
-<div class="meta">Zenn(機械学習) / 2026-12-11</div>
-<p class="sum">SESの営業をしていると、毎日すごい量の案件メールと要員紹介メールが届きます。 会社ごとにフォーマットはバラバラで、〜50万、140-180h、エンド直・貴社一社先まで、週3リモート可（出社相談） みたいな業界独特の書き方が普通に混ざっています。人間が読めば一発で分かるんですが、検索やマッチングに使うには決まったJSONスキーマに落とさないといけません。 クラウドのLLM APIで自動化しようと検…</p>
-</div>
-<div class="card">
 <a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html" target="_blank" rel="noopener">もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？</a>
 <div class="meta">ITmedia AI+ / 2026-12-11</div>
 <p class="sum">Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。</p>
-</div>
-<div class="card">
-<a href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/" target="_blank" rel="noopener">FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
-<p class="sum">デジタルコマース（東京都港区）が運営する成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。成人向け画像を作成し、審査を経てサービスサイト上で公開できる。 画像の生成方法は、AIと会話しながら作る「かんたんモード」と、直接指示文（プロンプト）...</p>
 </div>
 <div class="card">
 <a href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/" target="_blank" rel="noopener">日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業</a>
@@ -67,44 +132,9 @@ h1 { font-size:1.4rem; margin:0 0 4px; letter-spacing:.02em; }
 <p class="sum">TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。</p>
 </div>
 <div class="card">
-<a href="https://blog.nishimu.land/entry/2026/12/11/123705" target="_blank" rel="noopener">GitHubのPRをターミナルでさばくTUIクライアント rui を公開した - ちなみに</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
-<p class="sum">チームメンバーや AI コーディングエージェントが 1 日に何十本もの PR を開くようになると、ブラウザのタブではすぐに追い切れなくなります。 ずっと自分用に育てていた Rust 製の GitHub PR 用 TUI クライアント、rui を公開しました。 github.com 以前「ライトセーバーは自分で作る(2026年)」の記事で未公開として少...</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/medstatspartner/articles/bayesian-logistic-regression-model-building" target="_blank" rel="noopener">Pythonによる慢性腎疾患（CKD）患者の透析移行リスク推定：MCMCベイズロジスティック回帰モデルの構築(1/2)</a>
-<div class="meta">Zenn(機械学習) / 2026-12-11</div>
-<p class="sum">医療・ヘルスケアの分野で、pythonを用いた機械学習により新たな知見を得ることに興味があります。 本記事では、Kaggleで公開されている慢性腎疾患（CKD）患者の臨床検査データ（）を用いて、透析への移行を予測するMCMCベイズロジスティック回帰モデルを構築した事例をご紹介します。対象データは、2304名中31名が透析移行という極めて“低イベント”構造であり、通常のロジスティック回帰では不安定な…</p>
-</div>
-<div class="card">
-<a href="https://codezine.jp/article/detail/30600" target="_blank" rel="noopener">細かい手順を捨てたらAIは大胆になった ISUCON2026優勝エージェントの生ログが見せた設計判断</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
-<p class="sum">2026年10月31日に開催されたISUCON2026で、Claude Codeを中心に組んだAIエージェントが、人間の介入なしに8時間を走り切って優勝した。11月26日には、開発者の川崎禎紀氏が当日のセッションログを初公開し、HERPのエンジニアとともに読み解くオンラインイベント「ISUCON2026 優勝AIエージェント、8時間分の生ログを眺め...</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/satos_creator/articles/07b5f503b1841e" target="_blank" rel="noopener">未経験がAI作ってみた「MIB」#3</a>
-<div class="meta">Zenn(機械学習) / 2026-12-11</div>
-<p class="sum">こんにちは、Sato&#x27;s creatorです。 #2では、ZIPを開くだけで動く「日常用」の版ができたところまで書きました。今回はその続きで、ZIPを渡さなくても開ける形にした話です。 今回のテーマ：ファイルを渡さずに使ってもらう #2の版は、ZIPファイルを展開して開く形でした。自分で試すには十分です。でも、AIを触ったことがない人に「ZIPを展開して、このファイルを開いてください」とお願いする…</p>
-</div>
-<div class="card">
-<a href="https://www.itmedia.co.jp/news/article/2612/11/2000003953/" target="_blank" rel="noopener">Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
-<p class="sum">米Googleは12月10日（現地時間）、音声をテキストに変換するAIモデル「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を発表した。従来の「Gemini 3.5 Transcribe」シリーズの後継で、認識精度を向上させるとともに、APIの利用料金を引き下げた。開発者や企業向けに提供する他、一般ユーザー向けのGoogleのサービ...</p>
-</div>
-<div class="card">
 <a href="https://www.itmedia.co.jp/news/article/2612/11/2000003953/" target="_blank" rel="noopener">Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に</a>
 <div class="meta">ITmedia AI+ / 2026-12-11</div>
 <p class="sum">Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/haradatm/articles/c28dcbd5172194" target="_blank" rel="noopener">軌道予測 SHARP を疑似SDマップで試してみた: マップ詳細度と限界</a>
-<div class="meta">Zenn(機械学習) / 2026-12-11</div>
-<p class="sum">本記事は、Turing が公開している Japan Open Driving Dataset (JODD) のサンプル を Argoverse 2 Motion Forecasting 形式へ変換し、軌道予測モデルを Google Colab 上で検証するシリーズの 第5弾 です。 第1弾: 軌道予測 QCNetをJODDサンプルで試す: AIによるデータ変換から推論・FT前後の比較まで 第2弾:…</p>
-</div>
-<div class="card">
-<a href="https://www.afpbb.com/articles/-/3666913" target="_blank" rel="noopener">AIが28年末までに人間の能力を大幅に上回る可能性、アンソロピック</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
-<p class="sum">米AI開発企業アンソロピックのロゴ（資料写真、2026年9月17日撮影）。(c)ANDREJ IVANOV/AFP 【12月11日 AFP】人工知能（AI）開発大手の米アンソロピックのエコノミストらによると、高度なAIモデルの開発がますます自律的に進められるようになれば、2028年末までにAIは人間を「はるかに」上回る能力を持つ可能性がある。 ...</p>
 </div>
 <div class="card">
 <a href="https://www.itmedia.co.jp/news/article/2612/11/2000003900/" target="_blank" rel="noopener">AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査</a>
@@ -115,36 +145,6 @@ h1 { font-size:1.4rem; margin:0 0 4px; letter-spacing:.02em; }
 <a href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/" target="_blank" rel="noopener">キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に 「中傷控えて」</a>
 <div class="meta">ITmedia AI+ / 2026-12-11</div>
 <p class="sum">キヤノンマーケティングジャパンは、「第60回キヤノンフォトコンテスト」の入賞作品について、生成AIを利用したものではないとする声明を出した。</p>
-</div>
-<div class="card">
-<a href="https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/" target="_blank" rel="noopener">Googleのエンジニアが「AI開発の無謀なペース」を理由に同社を退職</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
-<p class="sum">Googleで14年間にわたってエンジニアとして働いてきたというジェフ・クリングナー氏が、AIの安全性に関する懸念から同社を退職したことを明らかにしました。 Why I Left Google https://whyileftgoogle.ai/ クリングナー氏は14年間にわたってGoogleで働いてきたエンジニアで、ほぼすべての期間をGoogle翻訳チームで過ご...</p>
-</div>
-<div class="card">
-<a href="https://www.itmedia.co.jp/news/article/2612/11/2000003946/" target="_blank" rel="noopener">Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）</a>
-<div class="meta">ITmedia AI+ / 2026-12-11</div>
-<p class="sum">Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。</p>
-</div>
-<div class="card">
-<a href="https://anond.hatelabo.jp/20261211094822" target="_blank" rel="noopener">JTCでAIミートプロキシやってるが、そろそろ限界が近づいてきた</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
-<p class="sum">新卒3年目、JTC勤務。 主な仕事は書類作成、メール転送、データ入力、社内向けの説明資料の作成。たまに会議に出て議事録を取ったり、関係部署に照会をかけたりする。典型的な大企業の若手事務系社員である。 最近、仕事があまりにも楽になってしまった。 会社で利用できる生成AIに資料を突っ込み、指示を出し、エンター...</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/initiate/articles/pokemon-generation-classifier" target="_blank" rel="noopener">機械はポケモンの画像から世代を判定できるか？</a>
-<div class="meta">Zenn(機械学習) / 2026-12-11</div>
-<p class="sum">筆者がちゃんと遊んだポケモンは、第 4 世代（ダイヤモンド・パールの世代）くらいである。実は半年ほど前に『Pokémon GO』を始めたのだが、知らないポケモンと次々に出会ううちに、ふと思った。 「新しいポケモンって、やっぱり新しいポケモンっぽく見えるな」 この「時代っぽさ」は、本当に絵から読み取れるものなのだろうか？ それとも、ただの思い込みなのだろうか？ 気になったので、機械に解かせてみること…</p>
-</div>
-<div class="card">
-<a href="https://tech.findy.co.jp/entry/2026/12/11/070000" target="_blank" rel="noopener">AI時代に見直したエンジニアのキャリアマップ ― 基礎力で越えるミドルの壁、全員のゴールとしてのシニア - Findy Tech Blog</a>
-<div class="meta">はてなブックマーク(IT) / 2026-12-11</div>
-<p class="sum">こんにちは。ファインディ株式会社でプリンシパルエンジニアをしている戸田です。 ファインディでは、AI時代の到来を受けて、エンジニアの等級と役職をまとめたキャリアマップの見直しを進めています。 等級制度やキャリアラダーを作る・見直すとき、どの等級までを全員に求めるのか、その先をどう広げるのかは悩むとこ...</p>
-</div>
-<div class="card">
-<a href="https://zenn.dev/makitech/articles/20261211_book_ref" target="_blank" rel="noopener">LLMの仕組みと構築を学ぶ技術書2選</a>
-<div class="meta">Zenn(機械学習) / 2026-12-11</div>
-<p class="sum">最近、業務でRAGパイプラインを組む機会があった。ベクトルDBの選定、チャンク戦略、リランキング……やることは山ほどあるのに、自分が扱っているLLMの内部動作をどこまで理解しているかと問われると、正直あやしい。Transformerのアテンション機構は説明できる。でも、トークナイザの設計判断やファインチューニング時の勾配の振る舞いまで踏み込めるかというと、表面的な理解で止まっている自覚があった。…</p>
 </div>
 <div class="card">
 <a href="https://qiita.com/amiriqbalseo/items/45213bc2e3c7f8b6404f" target="_blank" rel="noopener">What Is AI Agent Development? How Autonomous Agents Are Actually Built</a>
