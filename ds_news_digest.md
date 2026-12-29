@@ -1,55 +1,55 @@
-# データサイエンス ニュースダイジェスト (2026-12-28)
+# データサイエンス ニュースダイジェスト (2026-12-29)
 
-- [「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア](https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html) — ITmedia AI+ / 2026-12-27
-  - 2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。
-- [日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略](https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html) — ITmedia AI+ / 2026-12-27
-  - 工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。
-- [年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】](https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/) — ITmedia AI+ / 2026-12-27
-  - 2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。
-- [【特集】 ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた](https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html) — はてなブックマーク(IT) / 2026-12-27
-  - 【特集】 ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた
-- [DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘](https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/) — はてなブックマーク(IT) / 2026-12-27
-  - シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分...
-- [Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ](https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/) — ITmedia AI+ / 2026-12-27
-  - ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。
-- [キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ](https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/) — ITmedia AI+ / 2026-12-27
-  - データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。
-- [ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由](https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/) — ITmedia AI+ / 2026-12-27
-  - 後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。
-- [日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？](https://www.itmedia.co.jp/business/articles/2612/28/news026.html) — ITmedia AI+ / 2026-12-27
-  - AMDの元幹部が立ち上げたAI新興企業が、日本が主権を持つ「ソブリンAI」に挑んでいる。創業者のデビット・ベネットCEOは「日本にはAIのヒーローが必要だ」と語る。同社の戦略を取材した。
-- [AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年](https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/) — ITmedia AI+ / 2026-12-27
-  - OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。
-- [【AIこんな感じで使ってます】 大原はあんまり使ってません……いえ、控えめにAIを使ってます](https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html) — はてなブックマーク(IT) / 2026-12-27
-  - 【AIこんな感じで使ってます】 大原はあんまり使ってません……いえ、控えめにAIを使ってます
-- [[スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け](https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html) — はてなブックマーク(IT) / 2026-12-27
-  - [スタパ齋藤の「スタパトロニクスMobile」] MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け
-- [NumPy/SciPy製・厳密因果の相場レジーム判定「RegimeMesh」を公開](https://zenn.dev/kias7410/articles/b7a5778ad0bba2) — Zenn(機械学習) / 2026-12-27
-  - 金融時系列の分析やリスク管理において、「いま市場が平穏（Calm）なのか、レンジなのか、危機（Stress）なのか」を定量的に捉える 相場レジーム判定（Market Regime Identification） は定番のテーマです。 しかし、実際に過去の論文や実装をリアルな市場データで検証してみると、素朴なクラスタリング（KMeans や標準的な Gaussian HMM）は実運用でいくつもの構造…
-- [ラーメン店当てAIをSigLIP 2にしたら、思ってたのと違った](https://zenn.dev/watahaya/articles/niigata-ramen-dokomen-siglip2) — Zenn(機械学習) / 2026-12-27
-  - 新潟のラーメンの写真を見せると、どこのお店の一杯かを当てるWebサービス「どこ麺？」を個人で作っています🍜 12月13日に公開してから2週間で、たくさんの写真を教えてもらいました。 2026年12月27日の夜の数です 教えてくださったみなさんに感謝です🙏 写真が増えたおかげで、前はできなかったモデルの比較もできるようになりました。 前回の記事では、写真を見るAIにDINOv2を選んだ理由を「器の柄…
-- [読者殿に共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた](https://kindou.info/27814.html) — はてなブックマーク(IT) / 2026-12-27
-  - こんばんは、きんどうです。きんどう kindou.info はリニューアルに向けて準備を進めています。キッカケはいくつかあるんですが ・先週話題になりましたWebメディアのPVが全体的に落ちていってる件（Xトレンド） ・作家の氷堂リョージ先生のAI活用のポスト見ましてAI利用に興味を持った（ポスト） ・Claude codeの新刊紹...
-- [「その人らしく」は、汎用文を消すだけでは生まれない。DPO-SoupとAuthenticity Gapを読んで](https://zenn.dev/lonebula/articles/dpo-soup-authenticity-gap) — Zenn(機械学習) / 2026-12-27
-  - ※PR：この記事にはAmazonアフィリエイトリンクが含まれます。 大規模言語モデルに「私らしく書いて」とお願いしても、返ってくる文章はどこか無難で、誰が書いても同じような文になりがちです。私も文章を書く仕事をしていると、モデルが出してくる整った文章と、自分の癖のある文章とのあいだに、はっきりした距離を感じることがあります。整っているのに、自分ではない。そういう感覚です。 では、その距離は学習で縮…
-- [LLMのニューロンは読めるのか？ Qwen3のニューロンを1つ止めてみた](https://zenn.dev/50s_zerotohero/articles/3ce44dce7358b6) — Zenn(機械学習) / 2026-12-27
-  - 野球選手のデイビー・ロープス（Davey Lopes）の名前を入れて、手元のLLM、Qwen3-4Bに英文の続きを書かせてみました。 「デイビー・ロープスの主な競技は……」に続いたのは、正しく baseball（野球）。ところが、モデルの中のニューロンをたった1つ止めると、同じ英文の続きが golf（ゴルフ） に変わりました。 同じ箇所に別の野球選手、マリアノ・リベラ（Mariano Rivera…
-- [AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にカーネルレベルで任意のコードが実行される可能性。](https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html) — はてなブックマーク(IT) / 2026-12-27
-  - AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDropの認証を回避しゼロクリックでファイルを受信させ、最終的にはカー […] The post AppleがmacOS 27.3.1やiOS/iPadOS 27.3.1で修正したBoringSSLの脆弱性CVE-2026-114015は、AirDro…
+- [「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明](https://www.itmedia.co.jp/news/article/2612/29/2000004472/) — はてなブックマーク(IT) / 2026-12-29
+  - 米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。同社は公式...
+- [AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も](https://www.itmedia.co.jp/news/article/2612/29/2000004459/) — ITmedia AI+ / 2026-12-29
+  - 中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。
+- [手のサイン認識、反対の手だと41%。座標を「距離」に変えたら100%になった](https://zenn.dev/eight_blog/articles/6fa5b5993d9751) — Zenn(機械学習) / 2026-12-29
+  - MediaPipe で手の21点を取り、自分で決めたサイン（きつね・OK・電話・それ以外）を覚えさせました。片方の手だけで学習して、反対の手で確かめると、正解率は41%。学習方法も写真も変えずに、AI に渡す数字だけを変えたら100%になりました。 確認に使ったのは、反対の手で撮った80枚 学習：1種類36〜40枚、合計156枚（片方の手） 確認：1種類20枚、合計80枚（反対の手） 点の検出：M…
+- [因果AIとLLM開発の実践書5選](https://zenn.dev/soraml/articles/20261229_book_ref) — Zenn(機械学習) / 2026-12-29
+  - LLMをAPIで呼ぶだけなら簡単になったけれど、予測を超えた因果の話、モデルを自分で組み立てる話、プロンプトの設計、フレームワークの使い分け、こういった話題になると「どの本を読めばいいのか」が自分の中で曖昧になっていた。生成AI関連の本は毎月のように出ていて、半年前の記事のおすすめがもう古くなっていることにも気づく。 この数ヶ月で自分が困っていたのは、コーディング補助は当たり前になったのに、モデル…
+- [「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか](https://www.itmedia.co.jp/business/articles/2612/29/news014.html) — ITmedia AI+ / 2026-12-28
+  - 2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。
+- [2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る](https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/) — ITmedia AI+ / 2026-12-28
+  - ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。
+- [中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明](https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html) — ITmedia AI+ / 2026-12-28
+  - LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。
+- [【強化学習】マインスイーパーAIを作ったら、セコいズルを覚えて絶望した話](https://zenn.dev/hoshi_25/articles/767bd8940e896d) — Zenn(機械学習) / 2026-12-28
+  - この記事はTUT Advent Calendar 2026の没記事です。 この記事をお読みの皆さんはじめまして。豊橋技科大B2の Hoshi25 です。 昨年度は大学への慣れで忙しく記事を作成することができませんでしたが、今年度は満を持して作成してみることにしました。 拙い点などあると思いますがどうかよろしくお願いします！ 本記事には「強化学習」や「ニューラルネットワーク」といったいかつい単語が出…
+- [ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？](https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/) — ITmedia AI+ / 2026-12-28
+  - ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。
+- [LoRA入門：できるだけ少ない文字数で解説してみる](https://zenn.dev/orivanai/articles/lora-by-hand) — Zenn(機械学習) / 2026-12-28
+  - LoRA（Low-Rank Adaptation）は、元の重みを固定したまま小さな行列を足し、その足した部分だけを学習する方法です。 [1] 学習する重みが少ないので、少ないGPUメモリで追加学習できます。足した部分だけを保存すれば、用途ごとに付け替えられます。 スマートフォンのAI機能や、画像生成で決まった画風を出すときに使われています。[2][3] 目次 1. LoRAとは 2. LoRAの仕…
+- [AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい](https://blog.takuros.net/entry/2026/12/06/184945) — はてなブックマーク(IT) / 2026-12-28
+  - AWS re:Invent 2026(11月30日〜12月4日、ラスベガス)に現地で参加し、キーノートを5本聞きました。発表の全体はAmazonのニュースまとめにあるので、この記事では、これまで書いてきた本とつながる発表だけを取り上げます。推測や私の受け取り方も混ざるので、登壇者の話と私の解釈は分けて書きます。 「作る」から「本番...
+- [これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博](https://note.com/takahiroanno/n/n3e38ba985fbb) — はてなブックマーク(IT) / 2026-12-28
+  - 人類は、地球上で自分たちが最も賢い存在ではなくなるという事態を、かつて一度も経験したことがない。だから、そうした時代の到来にどう備えるかを考えるにあたって、歴史に先例を求めることは難しい。 AI革命はしばしば産業革命に匹敵すると言われる。しかし、産業革命の前も後も、何を発明するかを考え、法律を制定し...
+- [バンド音源からピアノ譜を作るツールを自作している話 (1) 全体像](https://zenn.dev/iro_engineer/articles/60b7529311fa1b) — Zenn(機械学習) / 2026-12-28
+  - mp3などの音源を入れるとピアノの楽譜（MusicXML）を出力してくれるツールを作っています。まだ途中ですが、ここまでの過程を5回に分けて残します。 このテキストはAIに下書きをしてもらっており、下記のような全5回を予定しています。いかんせんまだ開発も途中なので、この後も微調整の過程などをお送りしていくことになりそうです。 全体像と、最初に決めたこと（この記事） voice ラベルは「歌」ではな…
+- [誤差逆伝播法をできるだけ文字数少なく説明してみる](https://zenn.dev/orivanai/articles/backpropagation-by-hand) — Zenn(機械学習) / 2026-12-28
+  - 誤差逆伝播法（Backpropagation）は、ニューラルネットワークの学習で、損失（予測の外れの大きさ）に対する各重みの微分係数を、効率的に求める方法です。 [1] 勘違いしやすいのですが、誤差逆伝播法は、学習法ではありません。 その役割は、損失を逆から遡って直接減らすことではなく、微分係数（傾き）を求めることです。[1] 重みを調整するのは、そのあとです。 損失から重みへ遡り、途中の計算を使…
+- [Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告](https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/) — はてなブックマーク(IT) / 2026-12-28
+  - AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 WARNING: if you have been using Opus 5.6, ...
+- [消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている](https://gigazine.net/news/20261228-canva-ai-report/) — はてなブックマーク(IT) / 2026-12-28
+  - 画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。 Cut...
+- [脆弱性診断AIエージェント「aka」を内製して分かったこと - STORES Product Blog](https://product.st.inc/entry/aka-vulnerability-ai-agent) — はてなブックマーク(IT) / 2026-12-28
+  - こんにちは。技術推進本部のsohです。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージ...
+- [Provenance and Versioning of Research Artifacts / 研究成果物の来歴とバージョン管理](https://zenn.dev/irisworlds/articles/cb24eb11911943) — Zenn(機械学習) / 2026-12-28
+  - This article follows the launch note Dimensional Maths & Aster Archive / 次元数学とAster公開研究ノート. It covers the research track only: how the public research artifacts are versioned, and how their provenance…
+- [みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita](https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=twitter&utm_source=buffer) — はてなブックマーク(IT) / 2026-12-28
+  - 週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と...
+- [[scikit-learn入門シリーズのまとめ] 機械学習をゼロから学ぶ全11回の振り返りと学習ロードマップ](https://zenn.dev/haruhiro1020/articles/5a28b00d2e5826) — Zenn(機械学習) / 2026-12-28
+  - 本記事は， scikit-learn入門シリーズ のまとめ記事です． これまでの記事では，「機械学習とは何か？」という基礎から始まり， 回帰・分類・モデル評価・交差検証・教師なし学習・パイプラインまで， 機械学習を実践するための一通りの流れを説明してきました． 本記事では， 各記事で何を学んだのか scikit-learnを学ぶことで何ができるようになるのか どんな順番で学ぶと良いか（学習ロードマ…
+- [StudioYebisuさんはTwitterを使っています: 「Anthropic再び海外で炎上中 普段いちばん高いところから「AIの安全性」「透明性」を説教してくるAnthropicが、課金ユーザーのPCに暗号化スキャナーを黙って仕込んでバレたの、今年一番きれいな特大ブーメランだと思う。 発覚の経緯がまずロックすぎる。」 / Twitter](https://x.com/studio_yebisu/status/2137349136320229473) — はてなブックマーク(IT) / 2026-12-28
+  - StudioYebisuさんはTwitterを使っています: 「Anthropic再び海外で炎上中 普段いちばん高いところから「AIの安全性」「透明性」を説教してくるAnthropicが、課金ユーザーのPCに暗号化スキャナーを黙って仕込んでバレたの、今年一番きれいな特大ブーメランだと思う。 発覚の経緯がまずロックすぎる。」 / Twitter
+- [履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究](https://www.itmedia.co.jp/news/article/2612/27/2000004423/) — ITmedia AI+ / 2026-12-28
+  - 米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職…
+- [“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力](https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html) — ITmedia AI+ / 2026-12-28
+  - 2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。
+- [「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで](https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html) — ITmedia AI+ / 2026-12-28
+  - Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。
 - [VDNP v0.2 + CONNECT Reference Rebuild (REBUILT_FROM_SPECS) / VDNP v0.2 + CONNECT 参照実装の再構築（REBUILT_FROM_SPECS）](https://qiita.com/IrisWorlds/items/98808bcf90954d37edae) — Qiita(機械学習) / 2026-12-27
   - English This article is a technical summary of the VDNP v0.2 + CONNECT reference rebuild. VDNP is the Volumetric-Densometric Neural Prog...
-- [AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策](https://zenn.dev/datahashi/articles/1bbe3af5961383) — はてなブックマーク(IT) / 2026-12-27
-  - AIアシスタントやノートブック、社内分析ツールを PostgreSQL・Snowflake・BigQuery に接続するとき、ほとんどのチームが最初に取るセキュリティ対策は同じです。 「Read-Only のDBユーザーを渡しておけば安心。SELECT しかできないから本番を壊すことはない。」 確かに Read-Only 権限は必須であり、DROP TABLE、DELETE...
-- [立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う](https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd) — はてなブックマーク(IT) / 2026-12-27
-  - 立憲民主党の辻元清美参院議員は27日配信の自身のユーチューブチャンネルで、今年はつらいことが多く、人工知能（AI）に悩みを相談していたと振り返った。「皆さん、『強い辻元』とか期待されちゃってね。でも、私も人間やからね。もう半分ぐらい泣いてますよ、心の中で」と明かし、年末を機に「私はAIから自立する」と...
-- [Kaggle Gemma 4 Developer Agentコンペ振り返り ー118th Place Solution](https://zenn.dev/fusic/articles/757690f471f311) — Zenn(機械学習) / 2026-12-27
-  - Fusicのレオナです。 今回はKaggleの「Google - The Gemma 4 Developer Agent Competition」に参加しました。最終結果は7,139チーム中118位、スコア0.18で銀メダルでした。Public LBでは1,976位だったので、Private LBで大きく順位が上がりました。 先に結論を書くと、このコンペは運ゲーでした。同じ構成をseedだけ変えて…
-- [公開データセット（GSM8K・日本語MGSM）で3シード検証＋電卓連携してわかった、内部ループ推論の本当の強みと限界](https://zenn.dev/shakebenn/articles/09c9e8bfb15dc1) — Zenn(機械学習) / 2026-12-27
-  - TL;DR（30秒でわかるこの記事のまとめ） これまで自作の合成タスク（経路探索や多段計算）で効果を確認してきた「普段は元モデルのまま動き、必要なときだけ中間層を繰り返し通す仕組み」を、公開データセット（英語の算数文章題 GSM8K と、学習に一切使っていない日本語 MGSM）で検証しました。さらに「1シードの偶然ではないか」「電卓を付けたらどうなるか」「同じ中間8層・ループなしと比べて本当に勝っ…
-- [1.58ms・勾配ゼロで 5 宇宙の LoRA を生成した話 —— Weight Diffusion のバグ 3 連発と反ショートカット検証](https://zenn.dev/hakaba_channel/articles/a995ae8b4b0a70) — Zenn(機械学習) / 2026-12-27
-  - ニューラルネットに新しいタスクを解かせるとき、普通はデータとラベルを用意し、勾配降下法を何千ステップも回します。 では逆に、「世界が持つ局所的な近傍グラフ構造（トポロジー）」だけを条件に渡し、勾配計算ゼロ・1 回のフォワードパス（1.58 ms）で、その世界を解くニューラルネットの重み（LoRA）を直接生成できるか？ 個人研究 Project Ghost（v0.6.0・MIT・368 pytest…
-- [翼まわりの流れをGNNで予測するなら、ネットワークはどんな形になるのか ― 実装前に調べてみた](https://zenn.dev/otas20261115/articles/gnn-network-structure-airfrans) — Zenn(機械学習) / 2026-12-27
-  - 前回の記事「NNの入力層は固定なのに、節点数の違うCFD結果をどう学習するのか」では、GNN が「1 つの節点の計算ルール」を学習するので、節点数の違うメッシュも扱えることを調べてまとめました。今回は実装に入る前の段階として、例題を 1 つ決め、その例題を解くためのネットワークが具体的にどんな形になるのかを調べてまとめます。入力と出力の数、3 つの NN の層と幅、重みの数まで書き出してみて、思っ…
 - [Volumetric/Densometric Neural Programming & Dimensional Maths Overview / 体積・密度型ニューラルプログラミングと次元数学の概要](https://qiita.com/IrisWorlds/items/bc1366efc34882191626) — Qiita(機械学習) / 2026-12-26
   - English This note summarizes the public research direction hosted at https://huggingface.co/manus4oHER. Native formalisms stay distinc...
 - [How Enterprise AI Compute Budgets Shifted from Model Training to Production Inference in 2026](https://qiita.com/gnfunding/items/3dc711c48af7875e9bb4) — Qiita(機械学習) / 2026-12-26
